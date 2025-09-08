@@ -1,0 +1,174 @@
+body {
+  margin: 0 auto;
+  width: 1200px;
+  max-width: 100%;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-around;
+  border-radius: 12px;
+  align-items: center;
+  margin: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+nav button {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background-color: purple;
+  color: white;
+  width: 100px;
+}
+
+.hero {
+  background: url(henry.jpg) center/cover no-repeat;
+  width: 1200px;
+  height: 400px;
+  margin-top: 30px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  p {
+    color: white;
+    font-weight: 800;
+    font-size: 2em;
+    width: 400px;
+  }
+}
+
+.hero-message {
+  display: flex;
+  background-color: lightslategray;
+}
+.hmt {
+  margin: 50px;
+  margin-top: 80px;
+}
+.value {
+  background: url(pattern.jpg);
+  background-size: contain;
+  width: 1200px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .vtext {
+    text-align: center;
+  }
+  button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: black;
+    color: white;
+    width: 100px;
+  }
+}
+
+.follow {
+  display: flex;
+}
+
+.socials {
+  text-align: center;
+}
+
+footer {
+  width: 1200px;
+}
+
+.footerform {
+  padding: 30px;
+  text-align: center;
+  background-color: black;
+  color: white;
+  input {
+    padding: 8px;
+  }
+}
+
+.footerlinks {
+  font-size: 12px;
+  background-color: gray;
+  padding-top: 30px;
+  height: 200px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.footerend {
+  text-align: center;
+  padding: 30px;
+  background-color: black;
+  color: white;
+}
+
+@media (max-width: 800px) {
+  header nav {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 12px;
+    padding: 4px;
+    font-size: 12px;
+    button {
+      font-size: 12px;
+    }
+  }
+  .hero {
+    width: 800px;
+    margin-top: 30px;
+    p {
+      color: white;
+      font-weight: 800;
+      font-size: 2em;
+    }
+  }
+  .hero-message {
+    font-size: 12px;
+    display: block;
+    width: 800px;
+  }
+  .hmt {
+    margin: 50px;
+    margin-top: -10px;
+    padding: 12px;
+    padding-bottom: 30px;
+  }
+  .image {
+    display: none;
+  }
+  .value {
+    width: 800px;
+    margin-top: -50px;
+  }
+  .follow {
+    display: none;
+  }
+  .socials-image {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .footerlinks {
+    height: 200px;
+    display: block;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 400px) {
+  nav ul {
+    display: none;
+  }
+}
